@@ -62,7 +62,7 @@ public func leftPadding(toLength: Int, withPad character: Character) -> String
 
 ## localized()
 
-Uses self as key to Localizable.strings and returns it's localized value or self
+Uses self as key to Localizable.strings and returns its localized value or self
 
 ``` swift
 public func localized() -> String
