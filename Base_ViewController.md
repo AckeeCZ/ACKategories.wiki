@@ -36,12 +36,6 @@ var hasNavigationBar: Bool = true
 
 ## Methods
 
-## viewWillAppear(\_:)
-
-``` swift
-override open func viewWillAppear(_ animated: Bool)
-```
-
 ## viewDidFirstAppear(\_:)
 
 Method is called when `viewDidAppear(_:)` is called for the first time
@@ -62,4 +56,10 @@ open func viewWillFirstAppear(_ animated: Bool)
 
 ``` swift
 override open func viewDidAppear(_ animated: Bool)
+```
+
+## viewWillAppear(\_:)
+
+``` swift
+override open func viewWillAppear(_ animated: Bool)
 ```

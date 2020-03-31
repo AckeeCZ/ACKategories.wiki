@@ -16,20 +16,20 @@ Create OSLog with subsystem and category
 public static func osLog(subsystem: String = Bundle.main.bundleIdentifier ?? "-", category: String) -> OSLog
 ```
 
-## networkingLog()
-
-Create networking log
-
-``` swift
-public static func networkingLog() -> OSLog
-```
-
 ## appLog()
 
 Create app log
 
 ``` swift
 public static func appLog() -> OSLog
+```
+
+## networkingLog()
+
+Create networking log
+
+``` swift
+public static func networkingLog() -> OSLog
 ```
 
 ## lifecycleLog()

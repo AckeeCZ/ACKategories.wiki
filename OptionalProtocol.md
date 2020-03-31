@@ -6,24 +6,6 @@ public protocol OptionalProtocol
 
 ## Requirements
 
-## optional
-
-``` swift
-var optional: WrappedValue?
-```
-
-## WrappedValue
-
-``` swift
-public typealias WrappedValue = Wrapped
-```
-
-## optional
-
-``` swift
-var optional: WrappedValue?
-```
-
 ## \+(lhs:rhs:)
 
 Merge two dictionaries, if `lhs` contains same key as `rhs` it will be overwritten by `rhs` value
@@ -43,6 +25,24 @@ public func value<T>(for keyPath: String) -> T?
 ### Parameters
 
   - keyPath: Dot separated key path
+
+## optional
+
+``` swift
+var optional: WrappedValue?
+```
+
+## WrappedValue
+
+``` swift
+public typealias WrappedValue = Wrapped
+```
+
+## optional
+
+``` swift
+var optional: WrappedValue?
+```
 
 ## nilsRemoved
 

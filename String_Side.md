@@ -6,6 +6,12 @@ public enum Side
 
 ## Enumeration Cases
 
+## trailing
+
+``` swift
+case trailing
+```
+
 ## both
 
 ``` swift
@@ -16,12 +22,6 @@ case both
 
 ``` swift
 case leading
-```
-
-## trailing
-
-``` swift
-case trailing
 ```
 
 ## Properties
@@ -44,44 +44,12 @@ var isNumeric: Bool
 
 ## Methods
 
-## trimmed(charactersIn:from:)
+## leftPadding(toLength:withPad:)
 
-Removes characters in `characterSet` from sides of string
-
-``` swift
-public func trimmed(charactersIn string: String, from side: Side = .both) -> String
-```
-
-## normalized()
-
-Normalizes string - removes interpuction etc.
+Fill string with padding character to mach given length
 
 ``` swift
-public func normalized() -> String
-```
-
-## trimmed(characterSet:from:)
-
-Removes characters in `characterSet` from sides of string
-
-``` swift
-public func trimmed(characterSet: CharacterSet = .whitespacesAndNewlines, from side: Side = .both) -> String
-```
-
-## isValidEmail(regex:)
-
-Check if `self` is valid email with default regex
-
-``` swift
-public func isValidEmail(regex: String = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}") -> Bool
-```
-
-## localized()
-
-Uses self as key to Localizable.strings and returns its localized value or self
-
-``` swift
-public func localized() -> String
+public func leftPadding(toLength: Int, withPad character: Character) -> String
 ```
 
 ## matchesRegex(\_:)
@@ -102,10 +70,42 @@ public func removingDiacritics(_ locale: Locale = Locale.current) -> String
 
 If no locale is given `Locale.current` is used
 
-## leftPadding(toLength:withPad:)
+## localized()
 
-Fill string with padding character to mach given length
+Uses self as key to Localizable.strings and returns its localized value or self
 
 ``` swift
-public func leftPadding(toLength: Int, withPad character: Character) -> String
+public func localized() -> String
+```
+
+## trimmed(characterSet:from:)
+
+Removes characters in `characterSet` from sides of string
+
+``` swift
+public func trimmed(characterSet: CharacterSet = .whitespacesAndNewlines, from side: Side = .both) -> String
+```
+
+## normalized()
+
+Normalizes string - removes interpuction etc.
+
+``` swift
+public func normalized() -> String
+```
+
+## isValidEmail(regex:)
+
+Check if `self` is valid email with default regex
+
+``` swift
+public func isValidEmail(regex: String = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}") -> Bool
+```
+
+## trimmed(charactersIn:from:)
+
+Removes characters in `characterSet` from sides of string
+
+``` swift
+public func trimmed(charactersIn string: String, from side: Side = .both) -> String
 ```
