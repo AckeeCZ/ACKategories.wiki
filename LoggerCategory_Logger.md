@@ -8,20 +8,20 @@ Wrapper class for os\_log function
 
 ## Methods
 
-## osLog(subsystem:category:)
-
-Create OSLog with subsystem and category
-
-``` swift
-public static func osLog(subsystem: String = Bundle.main.bundleIdentifier ?? "-", category: String) -> OSLog
-```
-
 ## appLog()
 
 Create app log
 
 ``` swift
 public static func appLog() -> OSLog
+```
+
+## lifecycleLog()
+
+Create lifecycle log
+
+``` swift
+public static func lifecycleLog() -> OSLog
 ```
 
 ## networkingLog()
@@ -32,10 +32,10 @@ Create networking log
 public static func networkingLog() -> OSLog
 ```
 
-## lifecycleLog()
+## osLog(subsystem:category:)
 
-Create lifecycle log
+Create OSLog with subsystem and category
 
 ``` swift
-public static func lifecycleLog() -> OSLog
+public static func osLog(subsystem: String = Bundle.main.bundleIdentifier ?? "-", category: String) -> OSLog
 ```

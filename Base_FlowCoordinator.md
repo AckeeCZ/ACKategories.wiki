@@ -31,6 +31,14 @@ override public init()
 
 ## Properties
 
+## navigationController
+
+Reference to the navigation controller used within the flow
+
+``` swift
+var navigationController: UINavigationController?
+```
+
 ## childCoordinators
 
 Array of child coordinators
@@ -47,22 +55,6 @@ First VC of the flow. Must be set when FC starts.
 var rootViewController: UIViewController!
 ```
 
-## activeChild
-
-Currently active coordinator
-
-``` swift
-var activeChild: FlowCoordinator?
-```
-
-## navigationController
-
-Reference to the navigation controller used within the flow
-
-``` swift
-var navigationController: UINavigationController?
-```
-
 ## parentCoordinator
 
 Parent coordinator
@@ -71,14 +63,22 @@ Parent coordinator
 var parentCoordinator: FlowCoordinator?
 ```
 
-## Methods
+## activeChild
 
-## start(from:)
-
-Start by presenting from given VC. This method must be overriden by subclass.
+Currently active coordinator
 
 ``` swift
-open func start(from viewController: UIViewController)
+var activeChild: FlowCoordinator?
+```
+
+## Methods
+
+## start()
+
+Just start and return rootViewController. Object calling this method will connect returned view controller to the flow.
+
+``` swift
+@discardableResult open func start() -> UIViewController
 ```
 
 ## removeChild(\_:)
@@ -95,12 +95,12 @@ Start within existing navigation controller.
 open func start(with navigationController: UINavigationController)
 ```
 
-## start(in:)
+## start(from:)
 
-Start in window. Window's root VC is supposed to be set.
+Start by presenting from given VC. This method must be overriden by subclass.
 
 ``` swift
-open func start(in window: UIWindow)
+open func start(from viewController: UIViewController)
 ```
 
 ## stop(animated:)
@@ -111,18 +111,12 @@ Clean up. Must be called when FC finished the flow to avoid memory leaks and une
 open func stop(animated: Bool = false)
 ```
 
-## start()
+## start(in:)
 
-Just start and return rootViewController. Object calling this method will connect returned view controller to the flow.
-
-``` swift
-@discardableResult open func start() -> UIViewController
-```
-
-## navigationController(\_:didShow:animated:)
+Start in window. Window's root VC is supposed to be set.
 
 ``` swift
-public func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool)
+open func start(in window: UIWindow)
 ```
 
 ## addChild(\_:)
@@ -131,16 +125,22 @@ public func navigationController(_ navigationController: UINavigationController,
 public func addChild(_ flowController: FlowCoordinator)
 ```
 
-## handleDeeplink(\_:)
-
-Handle deep link with currently active coordinator. If not handled, function returns false
+## navigationController(\_:didShow:animated:)
 
 ``` swift
-@discardableResult open func handleDeeplink(_ deeplink: DeepLinkType) -> Bool
+public func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool)
 ```
 
 ## presentationControllerDidDismiss(\_:)
 
 ``` swift
 public func presentationControllerDidDismiss(_ presentationController: UIPresentationController)
+```
+
+## handleDeeplink(\_:)
+
+Handle deep link with currently active coordinator. If not handled, function returns false
+
+``` swift
+@discardableResult open func handleDeeplink(_ deeplink: DeepLinkType) -> Bool
 ```

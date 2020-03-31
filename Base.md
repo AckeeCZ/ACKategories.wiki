@@ -20,6 +20,14 @@ public init()
 
 ## Properties
 
+## memoryLoggingEnabled
+
+Turn on/off logging of init/deinit of base classes
+
+``` swift
+var memoryLoggingEnabled: Bool = true
+```
+
 ## viewModelMemoryLoggingEnabled
 
 Turn on/off logging of init/deinit of all VMs
@@ -27,12 +35,4 @@ Turn on/off logging of init/deinit of all VMs
 
 ``` swift
 var viewModelMemoryLoggingEnabled: Bool = true
-```
-
-## memoryLoggingEnabled
-
-Turn on/off logging of init/deinit of base classes
-
-``` swift
-var memoryLoggingEnabled: Bool = true
 ```

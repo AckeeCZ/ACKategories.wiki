@@ -6,10 +6,10 @@ public enum Side
 
 ## Enumeration Cases
 
-## trailing
+## leading
 
 ``` swift
-case trailing
+case leading
 ```
 
 ## both
@@ -18,10 +18,10 @@ case trailing
 case both
 ```
 
-## leading
+## trailing
 
 ``` swift
-case leading
+case trailing
 ```
 
 ## Properties
@@ -44,12 +44,36 @@ var isNumeric: Bool
 
 ## Methods
 
-## leftPadding(toLength:withPad:)
+## normalized()
 
-Fill string with padding character to mach given length
+Normalizes string - removes interpuction etc.
 
 ``` swift
-public func leftPadding(toLength: Int, withPad character: Character) -> String
+public func normalized() -> String
+```
+
+## trimmed(characterSet:from:)
+
+Removes characters in `characterSet` from sides of string
+
+``` swift
+public func trimmed(characterSet: CharacterSet = .whitespacesAndNewlines, from side: Side = .both) -> String
+```
+
+## trimmed(charactersIn:from:)
+
+Removes characters in `characterSet` from sides of string
+
+``` swift
+public func trimmed(charactersIn string: String, from side: Side = .both) -> String
+```
+
+## localized()
+
+Uses self as key to Localizable.strings and returns its localized value or self
+
+``` swift
+public func localized() -> String
 ```
 
 ## matchesRegex(\_:)
@@ -58,6 +82,22 @@ Returns **true** if `self` matches `regex`
 
 ``` swift
 public func matchesRegex(_ regex: String) -> Bool
+```
+
+## leftPadding(toLength:withPad:)
+
+Fill string with padding character to mach given length
+
+``` swift
+public func leftPadding(toLength: Int, withPad character: Character) -> String
+```
+
+## isValidEmail(regex:)
+
+Check if `self` is valid email with default regex
+
+``` swift
+public func isValidEmail(regex: String = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}") -> Bool
 ```
 
 ## removingDiacritics(\_:)
@@ -69,43 +109,3 @@ public func removingDiacritics(_ locale: Locale = Locale.current) -> String
 ```
 
 If no locale is given `Locale.current` is used
-
-## localized()
-
-Uses self as key to Localizable.strings and returns its localized value or self
-
-``` swift
-public func localized() -> String
-```
-
-## trimmed(characterSet:from:)
-
-Removes characters in `characterSet` from sides of string
-
-``` swift
-public func trimmed(characterSet: CharacterSet = .whitespacesAndNewlines, from side: Side = .both) -> String
-```
-
-## normalized()
-
-Normalizes string - removes interpuction etc.
-
-``` swift
-public func normalized() -> String
-```
-
-## isValidEmail(regex:)
-
-Check if `self` is valid email with default regex
-
-``` swift
-public func isValidEmail(regex: String = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}") -> Bool
-```
-
-## trimmed(charactersIn:from:)
-
-Removes characters in `characterSet` from sides of string
-
-``` swift
-public func trimmed(charactersIn string: String, from side: Side = .both) -> String
-```

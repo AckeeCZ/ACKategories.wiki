@@ -12,16 +12,16 @@ open class ViewController: UIViewController
 
 ## Initializers
 
-## init?(coder:)
-
-``` swift
-required public init?(coder aDecoder: NSCoder)
-```
-
 ## init()
 
 ``` swift
 public init()
+```
+
+## init?(coder:)
+
+``` swift
+required public init?(coder aDecoder: NSCoder)
 ```
 
 ## Properties
@@ -44,18 +44,18 @@ Method is called when `viewDidAppear(_:)` is called for the first time
 open func viewDidFirstAppear(_ animated: Bool)
 ```
 
+## viewDidAppear(\_:)
+
+``` swift
+override open func viewDidAppear(_ animated: Bool)
+```
+
 ## viewWillFirstAppear(\_:)
 
 Method is called when `viewWillAppear(_:)` is called for the first time
 
 ``` swift
 open func viewWillFirstAppear(_ animated: Bool)
-```
-
-## viewDidAppear(\_:)
-
-``` swift
-override open func viewDidAppear(_ animated: Bool)
 ```
 
 ## viewWillAppear(\_:)

@@ -14,6 +14,26 @@ Merge two dictionaries, if `lhs` contains same key as `rhs` it will be overwritt
 public func +<Key, Value>(lhs: [Key: Value], rhs: [Key: Value]) -> [Key: Value]
 ```
 
+## nilsRemoved
+
+Removes nils from dictionary
+
+``` swift
+var nilsRemoved: [Key: Value.WrappedValue]
+```
+
+## optional
+
+``` swift
+var optional: WrappedValue?
+```
+
+## optional
+
+``` swift
+var optional: WrappedValue?
+```
+
 ## value(for:)
 
 Simulation of classic valueForKeyPath method.
@@ -26,28 +46,8 @@ public func value<T>(for keyPath: String) -> T?
 
   - keyPath: Dot separated key path
 
-## optional
-
-``` swift
-var optional: WrappedValue?
-```
-
 ## WrappedValue
 
 ``` swift
 public typealias WrappedValue = Wrapped
-```
-
-## optional
-
-``` swift
-var optional: WrappedValue?
-```
-
-## nilsRemoved
-
-Removes nils from dictionary
-
-``` swift
-var nilsRemoved: [Key: Value.WrappedValue]
 ```
