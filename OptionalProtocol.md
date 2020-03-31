@@ -6,12 +6,10 @@ public protocol OptionalProtocol
 
 ## Requirements
 
-## \+(lhs:rhs:)
-
-Merge two dictionaries, if `lhs` contains same key as `rhs` it will be overwritten by `rhs` value
+## optional
 
 ``` swift
-public func +<Key, Value>(lhs: [Key: Value], rhs: [Key: Value]) -> [Key: Value]
+var optional: WrappedValue?
 ```
 
 ## WrappedValue
@@ -20,18 +18,18 @@ public func +<Key, Value>(lhs: [Key: Value], rhs: [Key: Value]) -> [Key: Value]
 public typealias WrappedValue = Wrapped
 ```
 
-## nilsRemoved
-
-Removes nils from dictionary
-
-``` swift
-var nilsRemoved: [Key: Value.WrappedValue]
-```
-
 ## optional
 
 ``` swift
 var optional: WrappedValue?
+```
+
+## \+(lhs:rhs:)
+
+Merge two dictionaries, if `lhs` contains same key as `rhs` it will be overwritten by `rhs` value
+
+``` swift
+public func +<Key, Value>(lhs: [Key: Value], rhs: [Key: Value]) -> [Key: Value]
 ```
 
 ## value(for:)
@@ -42,4 +40,14 @@ Simulation of classic valueForKeyPath method.
 public func value<T>(for keyPath: String) -> T?
 ```
 
-  - Parameter keyPath: Dot separated key path
+### Parameters
+
+  - keyPath: Dot separated key path
+
+## nilsRemoved
+
+Removes nils from dictionary
+
+``` swift
+var nilsRemoved: [Key: Value.WrappedValue]
+```

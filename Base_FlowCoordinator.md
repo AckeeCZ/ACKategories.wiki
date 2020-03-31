@@ -31,20 +31,20 @@ override public init()
 
 ## Properties
 
+## rootViewController
+
+First VC of the flow. Must be set when FC starts.
+
+``` swift
+var rootViewController: UIViewController!
+```
+
 ## activeChild
 
 Currently active coordinator
 
 ``` swift
 var activeChild: FlowCoordinator?
-```
-
-## childCoordinators
-
-Array of child coordinators
-
-``` swift
-var childCoordinators = [FlowCoordinator]()
 ```
 
 ## navigationController
@@ -55,6 +55,14 @@ Reference to the navigation controller used within the flow
 var navigationController: UINavigationController?
 ```
 
+## childCoordinators
+
+Array of child coordinators
+
+``` swift
+var childCoordinators = [FlowCoordinator]()
+```
+
 ## parentCoordinator
 
 Parent coordinator
@@ -63,28 +71,12 @@ Parent coordinator
 var parentCoordinator: FlowCoordinator?
 ```
 
-## rootViewController
-
-First VC of the flow. Must be set when FC starts.
-
-``` swift
-var rootViewController: UIViewController!
-```
-
 ## Methods
 
-## addChild(\_:)
+## removeChild(\_:)
 
 ``` swift
-public func addChild(_ flowController: FlowCoordinator)
-```
-
-## handleDeeplink(\_:)
-
-Handle deep link with currently active coordinator. If not handled, function returns false
-
-``` swift
-@discardableResult open func handleDeeplink(_ deeplink: DeepLinkType) -> Bool
+public func removeChild(_ flowController: FlowCoordinator)
 ```
 
 ## navigationController(\_:didShow:animated:)
@@ -93,16 +85,18 @@ Handle deep link with currently active coordinator. If not handled, function ret
 public func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool)
 ```
 
+## stop(animated:)
+
+Clean up. Must be called when FC finished the flow to avoid memory leaks and unexpcted behavior.
+
+``` swift
+open func stop(animated: Bool = false)
+```
+
 ## presentationControllerDidDismiss(\_:)
 
 ``` swift
 public func presentationControllerDidDismiss(_ presentationController: UIPresentationController)
-```
-
-## removeChild(\_:)
-
-``` swift
-public func removeChild(_ flowController: FlowCoordinator)
 ```
 
 ## start()
@@ -121,6 +115,20 @@ Start by presenting from given VC. This method must be overriden by subclass.
 open func start(from viewController: UIViewController)
 ```
 
+## addChild(\_:)
+
+``` swift
+public func addChild(_ flowController: FlowCoordinator)
+```
+
+## handleDeeplink(\_:)
+
+Handle deep link with currently active coordinator. If not handled, function returns false
+
+``` swift
+@discardableResult open func handleDeeplink(_ deeplink: DeepLinkType) -> Bool
+```
+
 ## start(in:)
 
 Start in window. Window's root VC is supposed to be set.
@@ -135,12 +143,4 @@ Start within existing navigation controller.
 
 ``` swift
 open func start(with navigationController: UINavigationController)
-```
-
-## stop(animated:)
-
-Clean up. Must be called when FC finished the flow to avoid memory leaks and unexpcted behavior.
-
-``` swift
-open func stop(animated: Bool = false)
 ```

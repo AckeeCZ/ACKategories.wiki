@@ -44,20 +44,36 @@ var isNumeric: Bool
 
 ## Methods
 
+## trimmed(charactersIn:from:)
+
+Removes characters in `characterSet` from sides of string
+
+``` swift
+public func trimmed(charactersIn string: String, from side: Side = .both) -> String
+```
+
+## normalized()
+
+Normalizes string - removes interpuction etc.
+
+``` swift
+public func normalized() -> String
+```
+
+## trimmed(characterSet:from:)
+
+Removes characters in `characterSet` from sides of string
+
+``` swift
+public func trimmed(characterSet: CharacterSet = .whitespacesAndNewlines, from side: Side = .both) -> String
+```
+
 ## isValidEmail(regex:)
 
 Check if `self` is valid email with default regex
 
 ``` swift
 public func isValidEmail(regex: String = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}") -> Bool
-```
-
-## leftPadding(toLength:withPad:)
-
-Fill string with padding character to mach given length
-
-``` swift
-public func leftPadding(toLength: Int, withPad character: Character) -> String
 ```
 
 ## localized()
@@ -76,14 +92,6 @@ Returns **true** if `self` matches `regex`
 public func matchesRegex(_ regex: String) -> Bool
 ```
 
-## normalized()
-
-Normalizes string - removes interpuction etc.
-
-``` swift
-public func normalized() -> String
-```
-
 ## removingDiacritics(\_:)
 
 Removes diacritics from string using given locale
@@ -94,18 +102,10 @@ public func removingDiacritics(_ locale: Locale = Locale.current) -> String
 
 If no locale is given `Locale.current` is used
 
-## trimmed(characterSet:from:)
+## leftPadding(toLength:withPad:)
 
-Removes characters in `characterSet` from sides of string
-
-``` swift
-public func trimmed(characterSet: CharacterSet = .whitespacesAndNewlines, from side: Side = .both) -> String
-```
-
-## trimmed(charactersIn:from:)
-
-Removes characters in `characterSet` from sides of string
+Fill string with padding character to mach given length
 
 ``` swift
-public func trimmed(charactersIn string: String, from side: Side = .both) -> String
+public func leftPadding(toLength: Int, withPad character: Character) -> String
 ```
