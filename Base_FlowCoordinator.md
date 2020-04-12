@@ -9,7 +9,7 @@ open class FlowCoordinator<DeepLinkType>: NSObject, UINavigationControllerDelega
 ``` 
 Starts with one of `start()` methods and ends with `stop()`.
 
-All start methods are supposed to be overriden and property `rootViewController` must be set in the end of the overriden implementation to avoid memory leaks.
+All start methods are supposed to be overridden and property `rootViewController` must be set in the end of the overridden implementation to avoid memory leaks.
 Don't forget to call super.start().
 ```
 
@@ -17,13 +17,9 @@ Don't forget to call super.start().
 
 `NSObject`, `UIAdaptivePresentationControllerDelegate`, `UINavigationControllerDelegate`
 
-## Nested Types
-
-[`Base.FlowCoordinator.NoDeepLink`](Base_FlowCoordinator_NoDeepLink)
-
 ## Initializers
 
-## init()
+### `init()`
 
 ``` swift
 override public init()
@@ -31,7 +27,7 @@ override public init()
 
 ## Properties
 
-## navigationController
+### `navigationController`
 
 Reference to the navigation controller used within the flow
 
@@ -39,15 +35,7 @@ Reference to the navigation controller used within the flow
 var navigationController: UINavigationController?
 ```
 
-## childCoordinators
-
-Array of child coordinators
-
-``` swift
-var childCoordinators = [FlowCoordinator]()
-```
-
-## rootViewController
+### `rootViewController`
 
 First VC of the flow. Must be set when FC starts.
 
@@ -55,7 +43,7 @@ First VC of the flow. Must be set when FC starts.
 var rootViewController: UIViewController!
 ```
 
-## parentCoordinator
+### `parentCoordinator`
 
 Parent coordinator
 
@@ -63,7 +51,15 @@ Parent coordinator
 var parentCoordinator: FlowCoordinator?
 ```
 
-## activeChild
+### `childCoordinators`
+
+Array of child coordinators
+
+``` swift
+var childCoordinators
+```
+
+### `activeChild`
 
 Currently active coordinator
 
@@ -73,7 +69,7 @@ var activeChild: FlowCoordinator?
 
 ## Methods
 
-## start()
+### `start()`
 
 Just start and return rootViewController. Object calling this method will connect returned view controller to the flow.
 
@@ -81,37 +77,7 @@ Just start and return rootViewController. Object calling this method will connec
 @discardableResult open func start() -> UIViewController
 ```
 
-## removeChild(\_:)
-
-``` swift
-public func removeChild(_ flowController: FlowCoordinator)
-```
-
-## start(with:)
-
-Start within existing navigation controller.
-
-``` swift
-open func start(with navigationController: UINavigationController)
-```
-
-## start(from:)
-
-Start by presenting from given VC. This method must be overriden by subclass.
-
-``` swift
-open func start(from viewController: UIViewController)
-```
-
-## stop(animated:)
-
-Clean up. Must be called when FC finished the flow to avoid memory leaks and unexpcted behavior.
-
-``` swift
-open func stop(animated: Bool = false)
-```
-
-## start(in:)
+### `start(in:)`
 
 Start in window. Window's root VC is supposed to be set.
 
@@ -119,25 +85,55 @@ Start in window. Window's root VC is supposed to be set.
 open func start(in window: UIWindow)
 ```
 
-## addChild(\_:)
+### `start(with:)`
+
+Start within existing navigation controller.
+
+``` swift
+open func start(with navigationController: UINavigationController)
+```
+
+### `start(from:)`
+
+Start by presenting from given VC. This method must be overridden by subclass.
+
+``` swift
+open func start(from viewController: UIViewController)
+```
+
+### `stop(animated:)`
+
+Clean up. Must be called when FC finished the flow to avoid memory leaks and unexpected behavior.
+
+``` swift
+open func stop(animated: Bool = false)
+```
+
+### `addChild(_:)`
 
 ``` swift
 public func addChild(_ flowController: FlowCoordinator)
 ```
 
-## navigationController(\_:didShow:animated:)
+### `removeChild(_:)`
+
+``` swift
+public func removeChild(_ flowController: FlowCoordinator)
+```
+
+### `navigationController(_:didShow:animated:)`
 
 ``` swift
 public func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool)
 ```
 
-## presentationControllerDidDismiss(\_:)
+### `presentationControllerDidDismiss(_:)`
 
 ``` swift
 public func presentationControllerDidDismiss(_ presentationController: UIPresentationController)
 ```
 
-## handleDeeplink(\_:)
+### `handleDeeplink(_:)`
 
 Handle deep link with currently active coordinator. If not handled, function returns false
 

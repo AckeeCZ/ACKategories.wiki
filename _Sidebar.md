@@ -1,25 +1,26 @@
-<details open>
+<details>
 <summary>Types</summary>
 
-  - [Base](Base)
-  - [Base.ViewModel](Base_ViewModel)
-  - [LoggerCategory](LoggerCategory)
-  - [LoggerCategory.Logger](LoggerCategory_Logger)
-  - [String.Side](String_Side)
+  - [Base](/Base)
+  - [Base.ViewModel](/Base_ViewModel)
+  - [Logger](/Logger)
+  - [LoggerCategory](/LoggerCategory)
+  - [String.Side](/String_Side)
 
 </details>
 
-<details open>
+<details>
 <summary>Protocols</summary>
 
-  - [OptionalProtocol](OptionalProtocol)
-  - [Reusable](Reusable)
+  - [OptionalProtocol](/OptionalProtocol)
+  - [Reusable](/Reusable)
 
 </details>
 
-<details open>
-<summary>Global Functions</summary>
+<details>
+<summary>Operators</summary>
 
-  - [=?(variable:value:)](=?\(variable:value:\))
+  - [+(lhs:rhs:)](/+\(lhs:rhs:\))
+  - [=?(variable:value:)](/=?\(variable:value:\))
 
 </details>

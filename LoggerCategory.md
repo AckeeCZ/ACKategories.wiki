@@ -6,13 +6,9 @@ Contains pre-defined OSLog categories
 public struct LoggerCategory
 ```
 
-## Nested Types
-
-[`LoggerCategory.Logger`](LoggerCategory_Logger)
-
 ## Properties
 
-## app
+### `app`
 
 Generic app logging category
 
@@ -20,18 +16,18 @@ Generic app logging category
 var app: String
 ```
 
-## lifecycle
-
-Lifecycle logging category
-
-``` swift
-var lifecycle: String
-```
-
-## networking
+### `networking`
 
 Networking logging category
 
 ``` swift
 var networking: String
+```
+
+### `lifecycle`
+
+Lifecycle logging category
+
+``` swift
+var lifecycle: String
 ```

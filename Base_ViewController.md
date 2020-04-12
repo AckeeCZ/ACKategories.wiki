@@ -12,13 +12,13 @@ open class ViewController: UIViewController
 
 ## Initializers
 
-## init()
+### `init()`
 
 ``` swift
 public init()
 ```
 
-## init?(coder:)
+### `init?(coder:)`
 
 ``` swift
 required public init?(coder aDecoder: NSCoder)
@@ -26,31 +26,29 @@ required public init?(coder aDecoder: NSCoder)
 
 ## Properties
 
-## hasNavigationBar
+### `hasNavigationBar`
 
 Navigation bar is shown/hidden in viewWillAppear according to this flag
 
 ``` swift
-var hasNavigationBar: Bool = true
+var hasNavigationBar: Bool
 ```
 
 ## Methods
 
-## viewDidFirstAppear(\_:)
-
-Method is called when `viewDidAppear(_:)` is called for the first time
+### `viewWillAppear(_:)`
 
 ``` swift
-open func viewDidFirstAppear(_ animated: Bool)
+override open func viewWillAppear(_ animated: Bool)
 ```
 
-## viewDidAppear(\_:)
+### `viewDidAppear(_:)`
 
 ``` swift
 override open func viewDidAppear(_ animated: Bool)
 ```
 
-## viewWillFirstAppear(\_:)
+### `viewWillFirstAppear(_:)`
 
 Method is called when `viewWillAppear(_:)` is called for the first time
 
@@ -58,8 +56,10 @@ Method is called when `viewWillAppear(_:)` is called for the first time
 open func viewWillFirstAppear(_ animated: Bool)
 ```
 
-## viewWillAppear(\_:)
+### `viewDidFirstAppear(_:)`
+
+Method is called when `viewDidAppear(_:)` is called for the first time
 
 ``` swift
-override open func viewWillAppear(_ animated: Bool)
+open func viewDidFirstAppear(_ animated: Bool)
 ```

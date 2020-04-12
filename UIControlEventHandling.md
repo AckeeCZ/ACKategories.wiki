@@ -1,4 +1,4 @@
-# CollectionWrapper.ActionWrapper.UIControlEventHandling
+# UIControlEventHandling
 
 ``` swift
 public protocol UIControlEventHandling

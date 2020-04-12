@@ -2,8 +2,8 @@
 
   - [Base](Base)
   - [Base.ViewModel](Base_ViewModel)
+  - [Logger](Logger)
   - [LoggerCategory](LoggerCategory)
-  - [LoggerCategory.Logger](LoggerCategory_Logger)
   - [String.Side](String_Side)
 
 # Protocols
@@ -11,8 +11,7 @@
   - [OptionalProtocol](OptionalProtocol)
   - [Reusable](Reusable)
 
-# Globals
+# Operators
 
-## Functions
-
+  - [+(lhs:rhs:)](+\(lhs:rhs:\))
   - [=?(variable:value:)](=?\(variable:value:\))

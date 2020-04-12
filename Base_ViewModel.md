@@ -8,7 +8,7 @@ open class ViewModel
 
 ## Initializers
 
-## init()
+### `init()`
 
 ``` swift
 public init()

@@ -9,3 +9,11 @@ open class TableHeaderFooterView: UIView
 ## Inheritance
 
 `UIView`
+
+## Methods
+
+### `layoutSubviews()`
+
+``` swift
+override open func layoutSubviews()
+```
