@@ -9,6 +9,7 @@
 # Protocols
 
   - [OptionalProtocol](OptionalProtocol)
+  - [Randomizable](Randomizable)
   - [Reusable](Reusable)
 
 # Operators

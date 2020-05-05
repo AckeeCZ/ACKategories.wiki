@@ -13,6 +13,7 @@
 <summary>Protocols</summary>
 
   - [OptionalProtocol](/OptionalProtocol)
+  - [Randomizable](/Randomizable)
   - [Reusable](/Reusable)
 
 </details>
