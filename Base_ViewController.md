@@ -34,6 +34,18 @@ Navigation bar is shown/hidden in viewWillAppear according to this flag
 var hasNavigationBar: Bool
 ```
 
+### `firstWillAppearOccurred`
+
+``` swift
+var firstWillAppearOccurred
+```
+
+### `firstDidAppearOccurred`
+
+``` swift
+var firstDidAppearOccurred
+```
+
 ## Methods
 
 ### `viewWillAppear(_:)`

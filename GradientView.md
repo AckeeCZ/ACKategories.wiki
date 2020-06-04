@@ -26,8 +26,8 @@ public init(colors: [UIColor], axis: NSLayoutConstraint.Axis)
 
 #### Parameters
 
-  - colors: The colors to be used for the gradient.
-  - axis: The axis of the gradient: `.vertical` for bottom-to-top gradient, `.horizontal` for left-to-right gradient.
+  - colors: - colors: The colors to be used for the gradient.
+  - axis: - axis: The axis of the gradient: `.vertical` for bottom-to-top gradient, `.horizontal` for left-to-right gradient.
 
 ### `init?(coder:)`
 

@@ -1,18 +1,28 @@
 # Types
 
-  - [Base](Base)
-  - [Base.ViewModel](Base_ViewModel)
-  - [Logger](Logger)
-  - [LoggerCategory](LoggerCategory)
-  - [String.Side](String_Side)
+  - [Base](/Base):
+    Just namespace for all base classes
+  - [LoggerCategory](/LoggerCategory):
+    Contains pre-defined OSLog categories
+  - [Logger](/Logger):
+    Wrapper class for os\_log function
+  - [Base.ViewModel](/Base_ViewModel):
+    Base class for all view models
+  - [String.Side](/String_Side)
 
 # Protocols
 
-  - [OptionalProtocol](OptionalProtocol)
-  - [Randomizable](Randomizable)
-  - [Reusable](Reusable)
+  - [OptionalProtocol](/OptionalProtocol)
+  - [Randomizable](/Randomizable):
+    Mark a type Randomizable
+    to get automatically synthesized `.random()` method for `Collection`s
+  - [Reusable](/Reusable)
 
 # Operators
 
-  - [+(lhs:rhs:)](+\(lhs:rhs:\))
-  - [=?(variable:value:)](=?\(variable:value:\))
+  - [=?(variable:value:)](/=%3F\(variable:value:\)):
+    Set value of left-hand side only if right-hand side differs from `nil`
+  - [=?(variable:value:)](/=%3F\(variable:value:\)):
+    Set value of left-hand side only if right-hand side differs from `nil`
+  - [+(lhs:rhs:)](/+\(lhs:rhs:\)):
+    Merge two dictionaries, if `lhs` contains same key as `rhs` it will be overwritten by `rhs` value

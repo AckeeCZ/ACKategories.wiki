@@ -6,6 +6,12 @@ public protocol OptionalProtocol
 
 ## Requirements
 
+## WrappedValue
+
+``` swift
+associatedtype WrappedValue
+```
+
 ## optional
 
 ``` swift

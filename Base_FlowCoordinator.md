@@ -43,6 +43,14 @@ First VC of the flow. Must be set when FC starts.
 var rootViewController: UIViewController!
 ```
 
+### `rootVCSetter`
+
+When flow coordinator handles modally presented flow, we are interested `rootVC` changes
+
+``` swift
+var rootVCSetter: (UIViewController?) -> ()
+```
+
 ### `parentCoordinator`
 
 Parent coordinator
@@ -139,4 +147,12 @@ Handle deep link with currently active coordinator. If not handled, function ret
 
 ``` swift
 @discardableResult open func handleDeeplink(_ deeplink: DeepLinkType) -> Bool
+```
+
+### `checkRootViewController()`
+
+Wait for a second and check whether rootViewController was set
+
+``` swift
+private func checkRootViewController()
 ```

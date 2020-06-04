@@ -10,6 +10,20 @@ open class TableHeaderFooterView: UIView
 
 `UIView`
 
+## Properties
+
+### `tableView`
+
+``` swift
+var tableView: UITableView?
+```
+
+### `status`
+
+``` swift
+var status: Status
+```
+
 ## Methods
 
 ### `layoutSubviews()`

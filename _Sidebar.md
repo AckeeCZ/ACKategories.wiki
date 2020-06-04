@@ -2,10 +2,10 @@
 <summary>Types</summary>
 
   - [Base](/Base)
-  - [Base.ViewModel](/Base_ViewModel)
+  - [Base.ViewModel](/Base.ViewModel)
   - [Logger](/Logger)
   - [LoggerCategory](/LoggerCategory)
-  - [String.Side](/String_Side)
+  - [String.Side](/String.Side)
 
 </details>
 
@@ -22,6 +22,6 @@
 <summary>Operators</summary>
 
   - [+(lhs:rhs:)](/+\(lhs:rhs:\))
-  - [=?(variable:value:)](/=?\(variable:value:\))
+  - [=?(variable:value:)](/=%3F\(variable:value:\))
 
 </details>
