@@ -8,6 +8,8 @@
     Wrapper class for os\_log function
   - [Base.ViewModel](/Base_ViewModel):
     Base class for all view models
+  - [UserDefault](/UserDefault):
+    A type safe property wrapper to set and get values from UserDefaults with support for defaults values.
   - [String.Side](/String_Side)
 
 # Protocols

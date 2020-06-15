@@ -6,6 +6,7 @@
   - [Logger](/Logger)
   - [LoggerCategory](/LoggerCategory)
   - [String.Side](/String.Side)
+  - [UserDefault](/UserDefault)
 
 </details>
 
