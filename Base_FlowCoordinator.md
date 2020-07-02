@@ -109,12 +109,12 @@ Start by presenting from given VC. This method must be overridden by subclass.
 open func start(from viewController: UIViewController)
 ```
 
-### `stop(animated:)`
+### `stop(animated:completion:)`
 
 Clean up. Must be called when FC finished the flow to avoid memory leaks and unexpected behavior.
 
 ``` swift
-open func stop(animated: Bool = false)
+open func stop(animated: Bool = false, completion: (() -> Void)? = nil)
 ```
 
 ### `addChild(_:)`
