@@ -13,7 +13,7 @@ public enum Base
 Turn on/off logging of init/deinit of base classes
 
 ``` swift
-var memoryLoggingEnabled: Bool
+var memoryLoggingEnabled:​ Bool = true
 ```
 
 ### `viewModelMemoryLoggingEnabled`
@@ -22,5 +22,5 @@ Turn on/off logging of init/deinit of all VMs
 ⚠️ Has no effect when Base.memoryLoggingEnabled is true
 
 ``` swift
-var viewModelMemoryLoggingEnabled: Bool
+var viewModelMemoryLoggingEnabled:​ Bool = true
 ```

@@ -3,7 +3,7 @@
 Handles view controllers connections and flow
 
 ``` swift
-open class FlowCoordinator<DeepLinkType>: NSObject, UINavigationControllerDelegate, UIAdaptivePresentationControllerDelegate
+open class FlowCoordinator<DeepLinkType>:​ NSObject, UINavigationControllerDelegate, UIAdaptivePresentationControllerDelegate
 ```
 
 ``` 
@@ -32,7 +32,7 @@ override public init()
 Reference to the navigation controller used within the flow
 
 ``` swift
-var navigationController: UINavigationController?
+var navigationController:​ UINavigationController?
 ```
 
 ### `rootViewController`
@@ -40,15 +40,7 @@ var navigationController: UINavigationController?
 First VC of the flow. Must be set when FC starts.
 
 ``` swift
-var rootViewController: UIViewController!
-```
-
-### `rootVCSetter`
-
-When flow coordinator handles modally presented flow, we are interested `rootVC` changes
-
-``` swift
-var rootVCSetter: (UIViewController?) -> ()
+var rootViewController:​ UIViewController!
 ```
 
 ### `parentCoordinator`
@@ -56,7 +48,7 @@ var rootVCSetter: (UIViewController?) -> ()
 Parent coordinator
 
 ``` swift
-var parentCoordinator: FlowCoordinator?
+var parentCoordinator:​ FlowCoordinator?
 ```
 
 ### `childCoordinators`
@@ -72,7 +64,7 @@ var childCoordinators
 Currently active coordinator
 
 ``` swift
-var activeChild: FlowCoordinator?
+var activeChild:​ FlowCoordinator?
 ```
 
 ## Methods
@@ -85,74 +77,66 @@ Just start and return rootViewController. Object calling this method will connec
 @discardableResult open func start() -> UIViewController
 ```
 
-### `start(in:)`
+### `start(in:​)`
 
 Start in window. Window's root VC is supposed to be set.
 
 ``` swift
-open func start(in window: UIWindow)
+open func start(in window:​ UIWindow)
 ```
 
-### `start(with:)`
+### `start(with:​)`
 
 Start within existing navigation controller.
 
 ``` swift
-open func start(with navigationController: UINavigationController)
+open func start(with navigationController:​ UINavigationController)
 ```
 
-### `start(from:)`
+### `start(from:​)`
 
 Start by presenting from given VC. This method must be overridden by subclass.
 
 ``` swift
-open func start(from viewController: UIViewController)
+open func start(from viewController:​ UIViewController)
 ```
 
-### `stop(animated:completion:)`
+### `stop(animated:​completion:​)`
 
 Clean up. Must be called when FC finished the flow to avoid memory leaks and unexpected behavior.
 
 ``` swift
-open func stop(animated: Bool = false, completion: (() -> Void)? = nil)
+open func stop(animated:​ Bool = false, completion:​ (() -> Void)? = nil)
 ```
 
-### `addChild(_:)`
+### `addChild(_:​)`
 
 ``` swift
-public func addChild(_ flowController: FlowCoordinator)
+public func addChild(_ flowController:​ FlowCoordinator)
 ```
 
-### `removeChild(_:)`
+### `removeChild(_:​)`
 
 ``` swift
-public func removeChild(_ flowController: FlowCoordinator)
+public func removeChild(_ flowController:​ FlowCoordinator)
 ```
 
-### `navigationController(_:didShow:animated:)`
+### `navigationController(_:​didShow:​animated:​)`
 
 ``` swift
-public func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool)
+public func navigationController(_ navigationController:​ UINavigationController, didShow viewController:​ UIViewController, animated:​ Bool)
 ```
 
-### `presentationControllerDidDismiss(_:)`
+### `presentationControllerDidDismiss(_:​)`
 
 ``` swift
-public func presentationControllerDidDismiss(_ presentationController: UIPresentationController)
+public func presentationControllerDidDismiss(_ presentationController:​ UIPresentationController)
 ```
 
-### `handleDeeplink(_:)`
+### `handleDeeplink(_:​)`
 
 Handle deep link with currently active coordinator. If not handled, function returns false
 
 ``` swift
-@discardableResult open func handleDeeplink(_ deeplink: DeepLinkType) -> Bool
-```
-
-### `checkRootViewController()`
-
-Wait for a second and check whether rootViewController was set
-
-``` swift
-private func checkRootViewController()
+@discardableResult open func handleDeeplink(_ deeplink:​ DeepLinkType) -> Bool
 ```

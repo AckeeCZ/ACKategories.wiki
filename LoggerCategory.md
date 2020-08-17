@@ -13,7 +13,7 @@ public struct LoggerCategory
 Generic app logging category
 
 ``` swift
-var app: String
+var app:​ String
 ```
 
 ### `networking`
@@ -21,7 +21,7 @@ var app: String
 Networking logging category
 
 ``` swift
-var networking: String
+var networking:​ String
 ```
 
 ### `lifecycle`
@@ -29,5 +29,5 @@ var networking: String
 Lifecycle logging category
 
 ``` swift
-var lifecycle: String
+var lifecycle:​ String
 ```
