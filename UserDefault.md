@@ -25,10 +25,10 @@ public init(_ key:​ String, `default`:​ Value, userDefaults:​ UserDefaults
 
 #### Parameters
 
-  - key:​ - key:​ Key for which the value should be saved
-  - default:​ - default:​ Default value to be used
-  - userDefaults:​ - userDefaults:​ `UserDefaults` where value should be saved into. Default is `UserDefaults.standard`
-  - errorLogger:​ - errorLogger:​ Closure that is triggered with error from encoding/decoding values from setter/getter
+  - key:​ Key for which the value should be saved
+  - default:​ Default value to be used
+  - userDefaults:​ `UserDefaults` where value should be saved into. Default is `UserDefaults.standard`
+  - errorLogger:​ Closure that is triggered with error from encoding/decoding values from setter/getter
 
 ### ``init(_:​`default`:​userDefaults:​)``
 
