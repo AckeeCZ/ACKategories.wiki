@@ -8,6 +8,6 @@ public protocol PropertyListValue
 ```
 
   - From UserDefaults;
-    The value parameter can be only property list objects:​ NSData, NSString, NSNumber, NSDate, NSArray, or NSDictionary.
+    The value parameter can be only property list objects: NSData, NSString, NSNumber, NSDate, NSArray, or NSDictionary.
     For NSArray and NSDictionary objects, their contents must be property list objects. For more information, see What is a
     Property List? in Property List Programming Guide.

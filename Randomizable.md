@@ -9,12 +9,12 @@ public protocol Randomizable
 
 ## Requirements
 
-## random()
+### random()
 
 ``` swift
 static func random() -> Self
 ```
 
-### Returns
+#### Returns
 
 Random instance of `Self`

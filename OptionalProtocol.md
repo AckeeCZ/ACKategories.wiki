@@ -6,8 +6,8 @@ public protocol OptionalProtocol
 
 ## Requirements
 
-## optional
+### optional
 
 ``` swift
-var optional:​ WrappedValue?
+var optional: WrappedValue?
 ```

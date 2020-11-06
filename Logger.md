@@ -8,12 +8,12 @@ Wrapper class for os\_log function
 
 ## Methods
 
-### `osLog(subsystem:​category:​)`
+### `osLog(subsystem:category:)`
 
 Create OSLog with subsystem and category
 
 ``` swift
-public static func osLog(subsystem:​ String = Bundle.main.bundleIdentifier ?? "-", category:​ String) -> OSLog
+public static func osLog(subsystem: String = Bundle.main.bundleIdentifier ?? "-", category: String) -> OSLog
 ```
 
 ### `appLog()`

@@ -3,7 +3,7 @@
 Base VC with no VM
 
 ``` swift
-open class FlowCoordinatorNoDeepLink:​ Base.FlowCoordinator<NoDeepLink>
+open class FlowCoordinatorNoDeepLink: Base.FlowCoordinator<NoDeepLink>
 ```
 
 ## Inheritance

@@ -23,7 +23,7 @@
 <details>
 <summary>Operators</summary>
 
-  - [+(lhs:​rhs:​)](./+\(lhs:​rhs:​\))
-  - [=?(variable:​value:​)](./=%3F\(variable:​value:​\))
+  - [+(lhs:rhs:)](./+\(lhs:rhs:\))
+  - [=?(variable:value:)](./=%3F\(variable:value:\))
 
 </details>
