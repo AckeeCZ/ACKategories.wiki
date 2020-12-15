@@ -42,3 +42,11 @@ required public init?(coder aDecoder: NSCoder)
 ``` swift
 var layerClass: Swift.AnyClass
 ```
+
+## Methods
+
+### `traitCollectionDidChange(_:)`
+
+``` swift
+open override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?)
+```
