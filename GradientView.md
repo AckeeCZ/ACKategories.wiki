@@ -21,7 +21,7 @@ open class GradientView: UIView
 Creates a gradient view with colors and axis
 
 ``` swift
-public init(colors: [UIColor], axis: NSLayoutConstraint.Axis)
+public init(colors: [UIColor] = [], axis: NSLayoutConstraint.Axis = .vertical)
 ```
 
 #### Parameters
@@ -41,6 +41,24 @@ required public init?(coder aDecoder: NSCoder)
 
 ``` swift
 var layerClass: Swift.AnyClass
+```
+
+### `axis`
+
+The axis of the gradient:​ `.vertical` for bottom-to-top gradient, `.horizontal` for left-to-right gradient.
+
+``` swift
+var axis: NSLayoutConstraint.Axis
+```
+
+Default value is `.vertical`
+
+### `colors`
+
+The colors to be used for the gradient
+
+``` swift
+var colors: [UIColor]
 ```
 
 ## Methods
