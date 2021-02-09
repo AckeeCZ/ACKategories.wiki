@@ -112,25 +112,25 @@ open func stop(animated: Bool = false, completion: (() -> Void)? = nil)
 ### `addChild(_:)`
 
 ``` swift
-public func addChild(_ flowController: FlowCoordinator)
+open func addChild(_ flowController: FlowCoordinator)
 ```
 
 ### `removeChild(_:)`
 
 ``` swift
-public func removeChild(_ flowController: FlowCoordinator)
+open func removeChild(_ flowController: FlowCoordinator)
 ```
 
 ### `navigationController(_:didShow:animated:)`
 
 ``` swift
-public func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool)
+open func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool)
 ```
 
 ### `presentationControllerDidDismiss(_:)`
 
 ``` swift
-public func presentationControllerDidDismiss(_ presentationController: UIPresentationController)
+open func presentationControllerDidDismiss(_ presentationController: UIPresentationController)
 ```
 
 ### `handleDeeplink(_:)`
