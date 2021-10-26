@@ -3,7 +3,7 @@
 Contains pre-defined OSLog categories
 
 ``` swift
-public struct LoggerCategory
+public struct LoggerCategory 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct LoggerCategory
 Generic app logging category
 
 ``` swift
-var app: String
+public static var app: String 
 ```
 
 ### `networking`
@@ -21,7 +21,7 @@ var app: String
 Networking logging category
 
 ``` swift
-var networking: String
+public static var networking: String 
 ```
 
 ### `lifecycle`
@@ -29,5 +29,5 @@ var networking: String
 Lifecycle logging category
 
 ``` swift
-var lifecycle: String
+public static var lifecycle: String 
 ```

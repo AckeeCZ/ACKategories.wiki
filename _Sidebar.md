@@ -23,7 +23,25 @@
 <details>
 <summary>Operators</summary>
 
-  - [+(lhs:rhs:)](./+\(lhs:rhs:\))
-  - [=?(variable:value:)](./=%3F\(variable:value:\))
+  - [=?](./=_)
+
+</details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [Array](./Array)
+  - [Bundle](./Bundle)
+  - [Collection](./Collection)
+  - [Date](./Date)
+  - [DateFormatter](./DateFormatter)
+  - [Dictionary](./Dictionary)
+  - [Int](./Int)
+  - [MKMapView](./MKMapView)
+  - [NSAttributedString](./NSAttributedString)
+  - [NumberFormatter](./NumberFormatter)
+  - [Optional](./Optional)
+  - [String](./String)
+  - [UserDefaults](./UserDefaults)
 
 </details>

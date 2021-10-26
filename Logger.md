@@ -3,7 +3,8 @@
 Wrapper class for os\_log function
 
 ``` swift
-@available(iOS 10.0, macOS 10.12, *) public struct Logger
+@available(iOS 10.0, macOS 10.12, *)
+public struct Logger 
 ```
 
 ## Methods
@@ -13,7 +14,7 @@ Wrapper class for os\_log function
 Create OSLog with subsystem and category
 
 ``` swift
-public static func osLog(subsystem: String = Bundle.main.bundleIdentifier ?? "-", category: String) -> OSLog
+public static func osLog(subsystem: String = Bundle.main.bundleIdentifier ?? "-", category: String) -> OSLog 
 ```
 
 ### `appLog()`
@@ -21,7 +22,7 @@ public static func osLog(subsystem: String = Bundle.main.bundleIdentifier ?? "-"
 Create app log
 
 ``` swift
-public static func appLog() -> OSLog
+public static func appLog() -> OSLog 
 ```
 
 ### `networkingLog()`
@@ -29,7 +30,7 @@ public static func appLog() -> OSLog
 Create networking log
 
 ``` swift
-public static func networkingLog() -> OSLog
+public static func networkingLog() -> OSLog 
 ```
 
 ### `lifecycleLog()`
@@ -37,5 +38,5 @@ public static func networkingLog() -> OSLog
 Create lifecycle log
 
 ``` swift
-public static func lifecycleLog() -> OSLog
+public static func lifecycleLog() -> OSLog 
 ```

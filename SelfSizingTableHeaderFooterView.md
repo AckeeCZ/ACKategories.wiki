@@ -3,7 +3,7 @@
 This view will autolayout its height, even when used as a tableHeaderView or tableFooterView.
 
 ``` swift
-open class SelfSizingTableHeaderFooterView: UITableViewHeaderFooterView
+open class SelfSizingTableHeaderFooterView: UITableViewHeaderFooterView 
 ```
 
 ## Inheritance
@@ -15,5 +15,5 @@ open class SelfSizingTableHeaderFooterView: UITableViewHeaderFooterView
 ### `layoutSubviews()`
 
 ``` swift
-override open func layoutSubviews()
+override open func layoutSubviews() 
 ```

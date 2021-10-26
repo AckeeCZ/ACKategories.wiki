@@ -3,7 +3,7 @@
 Base class for all view models
 
 ``` swift
-open class ViewModel
+open class ViewModel 
 ```
 
 ## Initializers
@@ -11,5 +11,5 @@ open class ViewModel
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```

@@ -3,7 +3,7 @@
 This view creates a gradient view with the defined colors
 
 ``` swift
-open class GradientView: UIView
+open class GradientView: UIView 
 ```
 
 > 
@@ -21,7 +21,7 @@ open class GradientView: UIView
 Creates a gradient view with colors and axis
 
 ``` swift
-public init(colors: [UIColor] = [], axis: NSLayoutConstraint.Axis = .vertical)
+public init(colors: [UIColor] = [], axis: NSLayoutConstraint.Axis = .vertical) 
 ```
 
 #### Parameters
@@ -32,7 +32,7 @@ public init(colors: [UIColor] = [], axis: NSLayoutConstraint.Axis = .vertical)
 ### `init?(coder:)`
 
 ``` swift
-required public init?(coder aDecoder: NSCoder)
+required public init?(coder aDecoder: NSCoder) 
 ```
 
 ## Properties
@@ -40,7 +40,7 @@ required public init?(coder aDecoder: NSCoder)
 ### `layerClass`
 
 ``` swift
-var layerClass: Swift.AnyClass
+override open class var layerClass: Swift.AnyClass 
 ```
 
 ### `axis`
@@ -48,7 +48,7 @@ var layerClass: Swift.AnyClass
 The axis of the gradient:​ `.vertical` for bottom-to-top gradient, `.horizontal` for left-to-right gradient.
 
 ``` swift
-var axis: NSLayoutConstraint.Axis
+public var axis: NSLayoutConstraint.Axis 
 ```
 
 Default value is `.vertical`
@@ -58,7 +58,7 @@ Default value is `.vertical`
 The colors to be used for the gradient
 
 ``` swift
-var colors: [UIColor]
+public var colors: [UIColor] 
 ```
 
 ## Methods
@@ -66,5 +66,5 @@ var colors: [UIColor]
 ### `traitCollectionDidChange(_:)`
 
 ``` swift
-open override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?)
+open override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?) 
 ```

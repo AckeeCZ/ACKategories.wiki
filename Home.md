@@ -1,16 +1,16 @@
 # Types
 
+  - [Base.ViewModel](./Base_ViewModel):
+    Base class for all view models
   - [Base](./Base):
     Just namespace for all base classes
+  - [String.Side](./String_Side)
   - [LoggerCategory](./LoggerCategory):
     Contains pre-defined OSLog categories
   - [Logger](./Logger):
     Wrapper class for os\_log function
-  - [Base.ViewModel](./Base_ViewModel):
-    Base class for all view models
   - [UserDefault](./UserDefault):
     A type safe property wrapper to set and get values from UserDefaults with support for defaults values.
-  - [String.Side](./String_Side)
 
 # Protocols
 
@@ -25,9 +25,20 @@
 
 # Operators
 
-  - [=?(variable:​value:​)](./=%3F\(variable:value:\)):
-    Set value of left-hand side only if right-hand side differs from `nil`
-  - [=?(variable:​value:​)](./=%3F\(variable:value:\)):
-    Set value of left-hand side only if right-hand side differs from `nil`
-  - [+(lhs:​rhs:​)](./+\(lhs:rhs:\)):
-    Merge two dictionaries, if `lhs` contains same key as `rhs` it will be overwritten by `rhs` value
+  - [=?](./=_)
+
+# Extensions
+
+  - [Array](./Array)
+  - [Bundle](./Bundle)
+  - [Collection](./Collection)
+  - [Date](./Date)
+  - [DateFormatter](./DateFormatter)
+  - [Dictionary](./Dictionary)
+  - [Int](./Int)
+  - [MKMapView](./MKMapView)
+  - [NSAttributedString](./NSAttributedString)
+  - [NumberFormatter](./NumberFormatter)
+  - [Optional](./Optional)
+  - [String](./String)
+  - [UserDefaults](./UserDefaults)

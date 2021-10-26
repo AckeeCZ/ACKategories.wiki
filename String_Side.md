@@ -1,7 +1,7 @@
 # String.Side
 
 ``` swift
-public enum Side
+public enum Side 
 ```
 
 ## Enumeration Cases

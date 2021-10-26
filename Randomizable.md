@@ -4,7 +4,7 @@ Mark a type Randomizable
 to get automatically synthesized `.random()` method for `Collection`s
 
 ``` swift
-public protocol Randomizable
+public protocol Randomizable 
 ```
 
 ## Requirements
@@ -15,6 +15,4 @@ public protocol Randomizable
 static func random() -> Self
 ```
 
-#### Returns
-
-Random instance of `Self`
+  - Returns: Random instance of `Self`

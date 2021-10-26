@@ -3,7 +3,7 @@
 Set of handlers for some undefined behaviors in the framework
 
 ``` swift
-public enum ErrorHandlers
+public enum ErrorHandlers 
 ```
 
 ## Properties
@@ -14,5 +14,5 @@ Called when `rootViewController` of the respective flow coordinator
 is deallocated before the actual stop method logic is called
 
 ``` swift
-var rootViewControllerDeallocatedBeforeStop: (() -> Void)?
+public static var rootViewControllerDeallocatedBeforeStop: (() -> Void)?
 ```

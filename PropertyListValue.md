@@ -4,7 +4,7 @@ Taken from:​ https:​//github.com/guillermomuntaner/Burritos/blob/master/Sour
 A type than can be stored in `UserDefaults`.
 
 ``` swift
-public protocol PropertyListValue
+public protocol PropertyListValue 
 ```
 
   - From UserDefaults;
