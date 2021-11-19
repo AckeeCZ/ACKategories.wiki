@@ -10,6 +10,12 @@ public typealias WrappedValue = Wrapped
 
 ## Properties
 
+### `optional`
+
+``` swift
+public var optional: WrappedValue? 
+```
+
 ### `isEmpty`
 
 Return `true` if `self` is empty or nil
@@ -32,10 +38,4 @@ Return `self` if it is not empty and not nil, otherwise return nil
 
 ``` swift
 public var nonEmpty: Wrapped? 
-```
-
-### `optional`
-
-``` swift
-public var optional: WrappedValue? 
 ```
