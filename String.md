@@ -20,26 +20,6 @@ public var isNumeric: Bool
 
 ## Methods
 
-### `random()`
-
-``` swift
-public static func random() -> String 
-```
-
-### `random(minLength:maxLength:allowedCharacters:)`
-
-``` swift
-public static func random(minLength: Int = 5,
-                              maxLength: Int = 10,
-                              allowedCharacters: String = "abcdefghijklmnopqrstuvwxyzěščřžýáíéABCDEFGHIJKLMNOPQRSTUVWXYZĚŠČŘŽÝÁÍÉ0123456789") -> String 
-```
-
-  - Parameters:
-      - minLength: Minimum length of a returned String
-      - maxLength: Maxium length of a returned String
-      - allowedCharacters: Letters that will be used in the randomization
-  - Returns: Randomized String
-
 ### `localized(comment:value:tableName:bundle:)`
 
 Uses `self` as key in stringsfile and returns its localized value or `self`
@@ -112,3 +92,23 @@ public func removingDiacritics(_ locale: Locale = Locale.current) -> String
 ```
 
 If no locale is given `Locale.current` is used
+
+### `random()`
+
+``` swift
+public static func random() -> String 
+```
+
+### `random(minLength:maxLength:allowedCharacters:)`
+
+``` swift
+public static func random(minLength: Int = 5,
+                              maxLength: Int = 10,
+                              allowedCharacters: String = "abcdefghijklmnopqrstuvwxyzěščřžýáíéABCDEFGHIJKLMNOPQRSTUVWXYZĚŠČŘŽÝÁÍÉ0123456789") -> String 
+```
+
+  - Parameters:
+      - minLength: Minimum length of a returned String
+      - maxLength: Maxium length of a returned String
+      - allowedCharacters: Letters that will be used in the randomization
+  - Returns: Randomized String

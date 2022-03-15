@@ -29,3 +29,9 @@ public func dequeueSupplementaryView<T>(ofKind kind: String, for indexPath: Inde
 ```
 
 View doesn't need to be registered as this method registers it before use.
+
+### `prototypeSupplementaryView(ofKind:type:)`
+
+``` swift
+public func prototypeSupplementaryView<T>(ofKind kind: String, type: T.Type = T.self) -> T where T: UICollectionReusableView 
+```
