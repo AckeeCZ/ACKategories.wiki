@@ -128,6 +128,18 @@ open func removeChild(_ flowController: FlowCoordinator)
 open func navigationController(_ navigationController: UINavigationController, didShow viewController: UIViewController, animated: Bool) 
 ```
 
+### `navigationController(_:interactionControllerFor:)`
+
+``` swift
+open func navigationController(_ navigationController: UINavigationController, interactionControllerFor animationController: UIViewControllerAnimatedTransitioning) -> UIViewControllerInteractiveTransitioning? 
+```
+
+### `navigationController(_:animationControllerFor:from:to:)`
+
+``` swift
+open func navigationController(_ navigationController: UINavigationController, animationControllerFor operation: UINavigationController.Operation, from fromVC: UIViewController, to toVC: UIViewController) -> UIViewControllerAnimatedTransitioning? 
+```
+
 ### `presentationControllerDidDismiss(_:)`
 
 ``` swift
