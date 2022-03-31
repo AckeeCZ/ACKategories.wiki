@@ -41,6 +41,7 @@
   - [NSAttributedString](./NSAttributedString)
   - [NumberFormatter](./NumberFormatter)
   - [Optional](./Optional)
+  - [Publisher](./Publisher)
   - [String](./String)
   - [UserDefaults](./UserDefaults)
 
