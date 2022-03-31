@@ -5,6 +5,7 @@
   - [Base.ViewModel](./Base.ViewModel)
   - [Logger](./Logger)
   - [LoggerCategory](./LoggerCategory)
+  - [Publishers.ZipMany](./Publishers.ZipMany)
   - [String.Side](./String.Side)
   - [UserDefault](./UserDefault)
 
@@ -42,6 +43,7 @@
   - [NumberFormatter](./NumberFormatter)
   - [Optional](./Optional)
   - [Publisher](./Publisher)
+  - [Publishers](./Publishers)
   - [String](./String)
   - [UserDefaults](./UserDefaults)
 

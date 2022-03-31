@@ -11,6 +11,8 @@
     Wrapper class for os\_log function
   - [UserDefault](./UserDefault):
     A type safe property wrapper to set and get values from UserDefaults with support for defaults values.
+  - [Publishers.ZipMany](./Publishers_ZipMany):
+    A publisher created by applying the zip function to an arbitrary number of upstream publishers.
 
 # Protocols
 
@@ -41,5 +43,6 @@
   - [NumberFormatter](./NumberFormatter)
   - [Optional](./Optional)
   - [Publisher](./Publisher)
+  - [Publishers](./Publishers)
   - [String](./String)
   - [UserDefaults](./UserDefaults)
