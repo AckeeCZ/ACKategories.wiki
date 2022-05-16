@@ -15,4 +15,4 @@ func clearLaunchScreenCache()
 You can put it in your app’s initialization code behind an argument flag that you enable during launch screen development,
 then leave it disabled when you’re not working on your launch screen.
 
-Source: https://rambo.codes/ios/quick-tip/2019/12/09/clearing-your-apps-launch-screen-cache-on-ios.html
+Source: https://rambo.codes/posts/2019-12-09-clearing-your-apps-launch-screen-cache-on-ios
