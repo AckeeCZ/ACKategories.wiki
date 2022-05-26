@@ -2,6 +2,8 @@
 
   - [Base.ViewModel](./Base_ViewModel):
     Base class for all view models
+  - [UserDefault](./UserDefault):
+    A type safe property wrapper to set and get values from UserDefaults with support for defaults values.
   - [Base](./Base):
     Just namespace for all base classes
   - [String.Side](./String_Side)
@@ -9,8 +11,6 @@
     Contains pre-defined OSLog categories
   - [Logger](./Logger):
     Wrapper class for os\_log function
-  - [UserDefault](./UserDefault):
-    A type safe property wrapper to set and get values from UserDefaults with support for defaults values.
   - [Publishers.ZipMany](./Publishers_ZipMany):
     A publisher created by applying the zip function to an arbitrary number of upstream publishers.
 

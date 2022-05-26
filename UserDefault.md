@@ -4,7 +4,7 @@ A type safe property wrapper to set and get values from UserDefaults with suppor
 
 ``` swift
 @propertyWrapper
-public struct UserDefault<Value: Codable> 
+public final class UserDefault<Value: Codable> 
 ```
 
 Usage:
@@ -38,7 +38,7 @@ public init(
 ### ``init(_:`default`:userDefaults:)``
 
 ``` swift
-init<Wrapped>(_ key: String, `default`: Optional<Wrapped> = nil, userDefaults: UserDefaults = .standard) where Value == Optional<Wrapped> 
+convenience init<Wrapped>(_ key: String, `default`: Optional<Wrapped> = nil, userDefaults: UserDefaults = .standard) where Value == Optional<Wrapped> 
 ```
 
 ## Properties
@@ -47,4 +47,11 @@ init<Wrapped>(_ key: String, `default`: Optional<Wrapped> = nil, userDefaults: U
 
 ``` swift
 public var wrappedValue: Value 
+```
+
+### `projectedValue`
+
+``` swift
+@available(iOS 13.0, macOS 10.15, *)
+    public var projectedValue: AnyPublisher<Value, Never> 
 ```
