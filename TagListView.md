@@ -3,6 +3,7 @@
 View to show collection of views in flow layout style
 
 ``` swift
+@objc(ACKTagListView)
 open class TagListView: UIView 
 ```
 
