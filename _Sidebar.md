@@ -3,6 +3,7 @@
 
   - [Base](./Base)
   - [Base.ViewModel](./Base.ViewModel)
+  - [BetterURL](./BetterURL)
   - [Logger](./Logger)
   - [LoggerCategory](./LoggerCategory)
   - [Publishers.ZipMany](./Publishers.ZipMany)

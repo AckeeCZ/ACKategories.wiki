@@ -11,6 +11,7 @@
     Contains pre-defined OSLog categories
   - [Logger](./Logger):
     Wrapper class for os\_log function
+  - [BetterURL](./BetterURL)
   - [Publishers.ZipMany](./Publishers_ZipMany):
     A publisher created by applying the zip function to an arbitrary number of upstream publishers.
 
